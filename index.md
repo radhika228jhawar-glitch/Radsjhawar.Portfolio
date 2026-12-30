@@ -1,10 +1,6 @@
 title: Home
 ---
 
----
-title: Home
----
-
 # Radhika Jhawar
 
 Quantitative Investment Model
