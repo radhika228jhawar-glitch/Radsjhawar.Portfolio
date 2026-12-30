@@ -5,4 +5,4 @@ title: Home
 
 Quantitative Investment Model
 
-Welcome to the siteFuck matthew .
+Welcome to the site .
