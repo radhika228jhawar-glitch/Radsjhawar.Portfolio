@@ -1,0 +1,18 @@
+---
+title: Home
+---
+
+# Quantitative Investment Model
+
+This site tracks a rules-based portfolio of up to 30 stocks from the S&P 500.
+
+## Current Focus
+- Relative fundamental ranking (ROE, P/E, EPS Growth)
+- Technical filters (above 200-day MA + positive 6-month return)
+- Equal weight, quarterly rebalance
+- Daily performance vs S&P 500
+
+[View Live Dashboard](https://your-streamlit-app-url.streamlit.app)
+
+## Latest Updates
+See the [Blog](/posts) for daily notes.
