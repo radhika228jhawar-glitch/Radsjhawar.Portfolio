@@ -1,7 +1,8 @@
 title: Home
 ---
 
-# Radhika Jhawar
+# About Myself
+Hi Everyone, my name is Radhika and purpose of this site is to track the portfolio returns based ...
 
 Quantitative Investment Model
 
