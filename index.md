@@ -1,6 +1,3 @@
-title: Home
----
-
 # About Myself
 Hi Everyone, my name is Radhika and purpose of this site is to track the portfolio returns based ...
 
@@ -14,3 +11,4 @@ Rules-based portfolio using relative ROE, P/E, and EPS Growth, plus technical fi
 
 ## Blog
 - [Latest Update](posts/2026-12-29-first-post.md)
+g
